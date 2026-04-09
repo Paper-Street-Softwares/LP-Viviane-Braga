@@ -42,7 +42,7 @@ export default function Hero({
 
         <MotionDivDownToUp>
           <div
-            className={`flex justify-center desktop1:justify-start font-bold leading-[40px] phone3:leading-[42px] tablet1:leading-[70px] desktop1:leading-[60px] desktop2:leading-[65px] text-center desktop1:text-left text-title4 phone2:text-title5 phone3:text-title5 tablet1:text-title7 mb-2 ${titleTextColor}`}
+            className={`flex justify-center desktop1:justify-start font-bold leading-[40px] phone3:leading-[42px] tablet1:leading-[70px] desktop1:leading-[60px] desktop2:leading-[65px] text-center desktop1:text-left text-title4 phone2:text-title5 phone3:text-title5 tablet1:text-title7 mb-2 text-white`}
           >
             <h1 dangerouslySetInnerHTML={{ __html: t("hero.title") }} />
           </div>
@@ -50,9 +50,7 @@ export default function Hero({
 
         <MotionDivDownToUp>
           <div className="flex justify-center w-full text-center desktop1:text-left desktop1:justify-start font-secondFont text-paragraph4 phone3:text-paragraph5">
-            <p className={`mb-[32px] ${subtitleTextColor}`}>
-              {t("hero.subtitle")}
-            </p>
+            <p className={`mb-[32px] text-white`}>{t("hero.subtitle")}</p>
           </div>
         </MotionDivDownToUp>
 
@@ -80,11 +78,11 @@ export default function Hero({
 
             <div className="flex justify-center desktop1:justify-start">
               <div
-                className={`flex flex-col items-center desktop1:flex-row ${obsTextColorOverride}`}
+                className={`flex flex-col items-center desktop1:flex-row ${obsTextColorOverride} text-white`}
               >
                 <span>{content.texts.hero.obsHero.icon}</span>
                 <p
-                  className={`ml-[10px] text-center font-secondFont desktop1:text-start mt-[12px] desktop1:mt-0 ${obsTextColorOverride}`}
+                  className={`ml-[10px] text-center font-secondFont desktop1:text-start mt-[12px] desktop1:mt-0 ${obsTextColorOverride} text-white`}
                 >
                   {t("hero.obsHero.text")}{" "}
                 </p>
@@ -192,7 +190,7 @@ export default function Hero({
               backgroundImage: `url(${content.texts.hero.backgroundPerson})`,
             }}
           >
-            <div className="relative z-10 flex w-full bg-colorBlack bg-opacity-0 items-left">
+            <div className="relative z-10 flex w-full bg-opacity-0 bg-colorBlack items-left">
               <div className="w-full text-secondary justify-evenly">
                 <div className="h-[100px] desktop1:h-[140px]" />
                 <div className="flex flex-col-reverse gap-[10px] desktop1:flex-row desktop1:justify-between mx-auto w-[90%] max-w-[1215px] items-center pb-[64px] pt-[40px] desktop1:pt-[0px] desktop1:pb-[0px]">
@@ -239,7 +237,7 @@ export default function Hero({
         <div id="home">
           {/* mobile */}
           <div className="w-full bg-top bg-repeat font-mainFont bg-bgSectionDark desktop1:hidden">
-            <div className="relative z-10 flex w-full bg-minititleDarkLabel bg-opacity-0 items-left">
+            <div className="relative z-10 flex w-full bg-opacity-0 bg-minititleDarkLabel items-left">
               <div className="w-full text-secondary justify-evenly">
                 <div className="h-[130px] desktop3:h-[140px]" />
                 <div className="flex flex-col-reverse gap-[40px]  desktop1:flex-row desktop1:justify-between mx-auto w-[90%] max-w-[1215px] items-center pb-[64px] pt-[40px] desktop1:pt-[68px] desktop1:pb-[96px]">
@@ -291,7 +289,7 @@ export default function Hero({
                       </div>
                       <MotionDivDownToUp>
                         <div className="flex justify-center desktop1:justify-start">
-                          <div className="flex flex-col items-center desktop1:flex-row text-white">
+                          <div className="flex flex-col items-center text-white desktop1:flex-row">
                             {content.texts.hero.obsHero.icon}
                             <p className="text-white  ml-[10px] text-center mt-[12px] desktop1:mt-0">
                               {t("hero.obsHero.text")}{" "}

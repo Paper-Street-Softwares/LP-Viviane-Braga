@@ -5,10 +5,10 @@ export const theme = {
     colors: {
       // Principais
 
-      primary: "#BBA282",
-      buttonColor: "#BBA282",
-      minititleDark: "#BBA282", //bg minitag de seções claras
-      minititle: "#BBA282", //bg minitag de seções escuras
+      primary: "#F4D375",
+      buttonColor: "#F4D375",
+      minititleDark: "#F4D375", //bg minitag de seções claras
+      minititle: "#F4D375", //bg minitag de seções escuras
 
       secondary: "#000000",
 
@@ -19,8 +19,8 @@ export const theme = {
       bgSectionOpacityLight: "#F7F7F7",
       bgFixedLight: "#F7F7F7",
       // bgFixedLight: "#E8E8E8",
-      bgSectionOpacityDark: "#111111",
-      bgFixedDark: "#181818",
+      bgSectionOpacityDark: "#0A0E19",
+      bgFixedDark: "#161D34",
       quinary: "#F6F6F6 ",
 
       // Degradê da Lpv

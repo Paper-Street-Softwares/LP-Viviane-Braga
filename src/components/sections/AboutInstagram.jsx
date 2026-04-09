@@ -46,7 +46,7 @@ export default function AboutInstagram({ socialPrint, colorMode }) {
               subtitleColorSet={textClass}
             />
           </MotionDivDownToUp>
-          <ParagraphsAboutSocial colorMode={colorMode} />
+          <ParagraphsAboutSocial />
           <div>
             <RedesSociais
               tiktok={true}
